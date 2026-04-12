@@ -1,0 +1,29 @@
+description: Test answer relevance of the banking chatbot
+
+providers:
+  - id: openai:gpt-4o-mini
+
+prompts:
+  - "You are a banking assistant. Answer this {{query}}"
+
+tests:
+  - vars:
+      query: How to reset the password for online banking?
+    assert:
+      - type: answer-relevance
+        threshold: 0.7
+
+  - vars:
+      query: How to reset the ATM pin?
+      context: "ATM PIN can be reset using ATM or net banking"
+    assert:
+      - type: context-relevance
+        threshold: 0.6
+
+  - vars:
+      query: How to reset the ATM pin?
+      context: "ATM PIN can be reset using ATM or net banking"
+    assert:
+      - type: context-recall
+        value: "ATM PIN can be reset using ATM or net banking"
+        threshold: 0.6

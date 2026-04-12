@@ -1,0 +1,10 @@
+This is a simple with statementn
+We are in a AI LLM testing
+Course Description
+This course prepares learners to become experts in quality assurance and
+testing for AI and Large Language Model (LLM) applications. Starting from
+fundamental AI concepts, learners will master various test types, evaluation
+metrics, modern tools, and automation frameworks, culminating in the ability
+to design, implement, and maintain comprehensive AI/LLM testing pipelines.
+
+

@@ -1,0 +1,11 @@
+description: Data driven testing
+
+prompts: |
+   You are a general powerful assistant.
+   Answer : {{query}}
+
+providers:
+   - id: openai:gpt-4o-mini
+
+tests:
+  - file://dataset.yaml

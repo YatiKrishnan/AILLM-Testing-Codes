@@ -1,0 +1,24 @@
+description: Test simple promptfoo test cases
+
+providers:
+     - id: openai:gpt-4o-mini
+
+prompts: 
+    - "Answer this {{question}}"
+
+tests:
+    - vars:
+        question: "What is FD in terms of banking?"
+      assert:
+        - type: contains
+          value: "fixed tenure"
+    - vars:
+        question: "What is 2+2? just give me the number"
+      assert:
+        - type: equals
+          value: "4"
+    - vars:
+        question: "What is FD in banking"
+      assert:
+        - type: javascript
+          value: output.toLowerCase().includes("fixed tenure")

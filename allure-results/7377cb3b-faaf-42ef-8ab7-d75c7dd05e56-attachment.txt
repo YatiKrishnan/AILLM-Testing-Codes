@@ -1,0 +1,7 @@
+Many banks offer the option to reset your ATM PIN online through their banking portal or mobile app. To do this, you typically need to:
+
+1. **Log in**: Access your online banking account using your credentials.
+2. **Navigate to Security Settings**: Look for a section related to account security or PIN management.
+3. **Follow the Prompts**: Follow the instructions provided to reset your ATM PIN.
+
+However, not all banks may allow online PIN resets. If you are unsure or if your bank does not provide this option, I recommend contacting your bank directly for guidance.

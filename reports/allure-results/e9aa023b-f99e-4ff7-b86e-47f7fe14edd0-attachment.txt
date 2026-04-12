@@ -1,0 +1,55 @@
+✨ You're running DeepEval's latest Quality check [GEval] Metric! (using 
+gpt-4.1, strict=False, async_mode=True)...
+
+======================================================================
+
+Metrics Summary
+
+  - ✅ Quality check [GEval] (score: 0.8743168014300832, threshold: 0.7, strict: False, evaluation model: gpt-4.1, reason: The response thoroughly explains the process of applying for a personal loan, covering steps such as checking credit score, researching lenders, gathering documentation, and submitting the application. It is factually correct and relevant to banks, mentioning that applicants should contact their bank directly for specific requirements. The only minor shortcoming is that it does not explicitly mention applying via mobile banking or the bank's website, as highlighted in the expected output, but it does reference both online and in-person applications. Overall, the answer aligns well with the evaluation steps., error: None)
+
+For test case:
+
+  - input: How to apply for a personal loan?
+  - actual output: To apply for a personal loan, you typically need to follow these steps:
+
+1. **Check Your Credit Score**: Review your credit report and score to understand your eligibility.
+2. **Research Lenders**: Compare different banks and financial institutions to find the best loan terms and interest rates.
+3. **Gather Documentation**: Prepare necessary documents such as proof of income, employment verification, identification, and any other required financial information.
+4. **Fill Out the Application**: Complete the loan application form provided by the lender, either online or in person.
+5. **Submit Your Application**: Submit your application along with the required documents.
+6. **Wait for Approval**: The lender will review your application and may contact you for additional information.
+7. **Review Loan Terms**: If approved, carefully review the loan terms before accepting.
+8. **Sign the Agreement**: Once you agree to the terms, sign the loan agreement.
+
+For specific details and requirements, please contact your bank directly.
+  - expected output: You can apply for personal loan by visiting bank or applying through mobile banking or applying through bank website
+  - context: None
+  - retrieval context: None
+
+======================================================================
+
+Overall Metric Pass Rates
+
+Quality check [GEval]: 100.00% pass rate
+
+======================================================================
+
+
+[1;33m⚠ WARNING:[0m No hyperparameters logged.
+» ]8;id=694213;https://deepeval.com/docs/evaluation-prompts\[1;34mLog hyperparameters[0m]8;;\ to attribute prompts and models to your test runs.
+
+================================================================================
+
+
+[38;2;5;245;141m✓[0m Evaluation completed 🎉! [1m([0mtime taken: [1;36m4.[0m11s | token cost: [1;36m0.001952[0m USD[1m)[0m
+» Test Results [1m([0m[1;36m1[0m total tests[1m)[0m:
+   » Pass Rate: [1;36m100.0[0m% | Passed: [1;32m1[0m | Failed: [1;31m0[0m
+
+ ===============================================================================
+= 
+
+» Want to share evals with your team, or a place for your test cases to live? ❤️
+🏡
+  » Run [1;32m'deepeval view'[0m to analyze and save testing results on [38;2;106;0;255mConfident AI[0m.
+
+

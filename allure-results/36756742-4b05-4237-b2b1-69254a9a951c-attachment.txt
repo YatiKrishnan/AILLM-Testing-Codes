@@ -1,0 +1,10 @@
+Query: How to reset ATM PIN?
+Answer: To reset your ATM PIN, you typically need to contact your bank directly or use their online banking services if available. Most banks provide a way to reset your PIN through their mobile app or website. If you are unsure, please contact your bank for specific instructions on how to reset your ATM PIN.
+Query: Can I do it online?
+Answer: Many banks offer the option to reset your ATM PIN online through their online banking platform or mobile app. However, the availability of this feature can vary by bank. I recommend checking your bank's website or contacting them directly for specific instructions on whether you can reset your ATM PIN online.
+Query: Do I need registered mobile number?
+Answer: Yes, in most cases, you will need a registered mobile number to reset your ATM PIN online. This is often used for verification purposes, such as receiving a one-time password (OTP). If you have any issues or are unsure, please contact your bank for assistance.
+Query: Is there any fees for pin reset?
+Answer: Fees for resetting an ATM PIN can vary by bank and their specific policies. Some banks may charge a fee, while others may offer this service for free. To get accurate information regarding any potential fees, please contact your bank directly.
+Query: What to do If I lost card?
+Answer: If you have lost your card, you should contact your bank immediately to report the loss. They can help you block the card to prevent unauthorized transactions and guide you on how to obtain a replacement card. It's important to act quickly to protect your account.

@@ -1,0 +1,8 @@
+To reset your ATM PIN, you typically need to follow these steps:
+
+1. **Visit Your Bank's ATM**: Go to an ATM that belongs to your bank.
+2. **Select the Option**: Look for an option that says "Change PIN" or "Reset PIN."
+3. **Authenticate**: You may need to enter your current PIN for verification.
+4. **Follow Instructions**: Follow the on-screen instructions to set a new PIN.
+
+If you are unable to reset your PIN at the ATM, or if you have forgotten your current PIN, I recommend contacting your bank directly for assistance. They will provide you with the necessary steps to reset your PIN securely.

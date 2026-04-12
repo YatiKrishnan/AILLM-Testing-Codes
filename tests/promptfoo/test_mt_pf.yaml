@@ -1,0 +1,36 @@
+description: Multi-turn testing
+
+providers:
+  - id: openai:gpt-4o-mini
+
+prompts:
+  - |
+    You are a professional banking customer support assistant
+
+    Rules:
+    - Give correct banking information.
+    - If unsure say contact bank.
+    - Never guess policies
+    - Always follow banking compliance
+    - For fraud or security issues advise contact bank immediately
+    - Only provide the answer related to bank query
+
+    Conversation history: {{messages}}
+
+tests:
+  - description: " Turn - 3"
+    vars:
+      messages: |
+          user: I am thinking of taking a personal loan
+          assistant: Sure, I can help you to understand
+          user: What is the usual interest rate?
+          assistant: It depends on your credit profile and bank policies
+          user: Can I prepay it early?
+    assert:
+      - type: llm-rubric
+        value: |
+           Must correctly explain related to prepayment
+        threshold: 0.5
+          
+
+          

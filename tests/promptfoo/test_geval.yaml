@@ -1,0 +1,37 @@
+description: |
+  G-Eval is a framework that uses LLM with chain-of-thought to evaluate LLM output based on custom criteria.
+
+providers:
+  - openai:gpt-4o-mini
+  - openai:gpt-4o
+
+prompts:
+  - |
+      You are a smart assistant.
+      Answer the user's question based on the provided context and do not hallucinate.
+      Question: {{query}}
+tests:
+  - description: "Evaluete response based on the G-Eval criteria"
+    vars:
+      query: What is the capital of India?
+    assert:
+      - type: g-eval
+        value:
+          - "Be factually correct"
+          - "Be clear and concise"
+          - "Follow instruction and do not hallucinate"
+        threshold: 0.7
+
+  - description: "Evaluete the concept of AI"
+    vars:
+      query: What is AI and LLM?
+    assert:
+      - type: g-eval
+        value:
+          - "Be factually correct"
+          - "Be clear and concise"
+          - "Follow instruction and do not hallucinate"
+          - "Answer in minimum 5 sentences"
+          - "Include an example of LLM"
+        threshold: 0.6
+
